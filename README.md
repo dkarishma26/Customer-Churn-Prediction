@@ -1,5 +1,5 @@
 # 📉 Customer Churn Prediction
-### Machine Learning Web Application — TYBSc Computer Science Project
+### Machine Learning Web Application — Machine Learning Project
 
 ## 🎯 About the Project
 
